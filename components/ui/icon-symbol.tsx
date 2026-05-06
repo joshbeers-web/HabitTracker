@@ -14,10 +14,45 @@ type IconSymbolName = keyof typeof MAPPING;
  * - see SF Symbols in the [SF Symbols](https://developer.apple.com/sf-symbols/) app.
  */
 const MAPPING = {
+  // Original
   'house.fill': 'home',
   'paperplane.fill': 'send',
   'chevron.left.forwardslash.chevron.right': 'code',
   'chevron.right': 'chevron-right',
+  // Navigation & UI
+  'checkmark.circle.fill': 'check-circle',
+  'checkmark.circle': 'check-circle-outline',
+  'checkmark': 'check',
+  'chart.bar.fill': 'bar-chart',
+  'chart.bar': 'bar-chart',
+  'list.bullet': 'list',
+  'plus': 'add',
+  'trash': 'delete',
+  'pencil': 'edit',
+  // Habit icons
+  'star.fill': 'star',
+  'flame.fill': 'local-fire-department',
+  'figure.run': 'directions-run',
+  'book.fill': 'menu-book',
+  'heart.fill': 'favorite',
+  'drop.fill': 'water-drop',
+  'moon.fill': 'bedtime',
+  'sun.max.fill': 'wb-sunny',
+  'dumbbell.fill': 'fitness-center',
+  'fork.knife': 'restaurant',
+  'music.note': 'music-note',
+  'bicycle': 'directions-bike',
+  'leaf.fill': 'eco',
+  'bed.double.fill': 'hotel',
+  'figure.walk': 'directions-walk',
+  'cup.and.saucer.fill': 'coffee',
+  'paintbrush.fill': 'brush',
+  'map.fill': 'map',
+  'camera.fill': 'camera-alt',
+  'pills.fill': 'medication',
+  'figure.yoga': 'self-improvement',
+  'laptopcomputer': 'laptop',
+  'brain.head.profile': 'psychology',
 } as IconMapping;
 
 /**
